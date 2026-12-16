@@ -1,6 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        // 1. Create instances
+        //Create examples
         Bank bank = new Bank("Steppe Bank", "Almaty");
 
         Customer alice = new Customer(1, "Alice", "alice@mail.com");
@@ -19,20 +19,19 @@ public class Main {
         bank.addCustomer(bob);
         bank.addCustomer(guest);
 
-        // 2. Use setters / getters and methods
         guest.setName("Charlie");
         guest.setEmail("charlie@mail.com");
         System.out.println("Renamed guest to: " + guest.getName());
 
         a1.deposit(500);
-        b1.withdraw(10000);          // fails: not enough money
+        b1.withdraw(10000);
         a2.transferTo(b1, 1000);
 
-        // 3. Output to console
+        //Output to console
         bank.printAll();
 
-        // 4. Compare objects
-        System.out.println("\n=== Comparisons ===");
+        //Compare objects
+        System.out.println("\nComparisons ");
         if (a1.getBalance() > b1.getBalance())
             System.out.println(a1.getAccountNumber() + " has more money than " + b1.getAccountNumber());
         else if (a1.getBalance() < b1.getBalance())
@@ -42,6 +41,6 @@ public class Main {
 
         System.out.println("Alice vs Bob total: " + alice.getTotalBalance() + " vs " + bob.getTotalBalance());
         System.out.println("Richest customer: " + bank.getRichestCustomer().getName());
-        System.out.println("Same object? alice == bob: " + (alice == bob));
+        System.out.println("Same object? Alice == Bob: " + (alice == bob));
     }
 }

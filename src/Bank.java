@@ -40,7 +40,7 @@ public class Bank {
     }
 
     public void printAll() {
-        System.out.println("=== " + name + " (" + address + ") ===");
+        System.out.println("" + name + " (" + address + ") ");
         for (Customer c : customers) {
             System.out.println(c);
             for (BankAccount a : c.getAccounts()) System.out.println("   " + a);

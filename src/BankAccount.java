@@ -1,6 +1,6 @@
 public class BankAccount {
     private String accountNumber;
-    private String type;      // e.g. "Savings", "Checking"
+    private String type;
     private double balance;
 
     public BankAccount() {
